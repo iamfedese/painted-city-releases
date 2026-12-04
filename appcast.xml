@@ -3,15 +3,14 @@
   <channel>
     <title>Painted City</title>
     <item>
-      <title>Painted City 1.8</title>
-      <pubDate>Fri, 04 Dec 2026 14:29:36 +0000</pubDate>
-      <sparkle:version>60</sparkle:version>
-      <sparkle:shortVersionString>1.8</sparkle:shortVersionString>
+      <title>Painted City 1.9</title>
+      <pubDate>Fri, 04 Dec 2026 15:00:44 +0000</pubDate>
+      <sparkle:version>62</sparkle:version>
+      <sparkle:shortVersionString>1.9</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>The seasons now show in every style: Screen Print, Cubism Monotone and Expressionism follow spring, autumn and winter, and turn white under snow.</p>
-<p>New weather: Snow on the Ground, a bright winter day with snow lying and none falling.</p>
-<p>The first time you open Painted City, a note shows where its settings are (the framed-picture icon in the menu bar).</p>]]></description>
-      <enclosure url="https://github.com/iamfedese/painted-city-releases/releases/download/v1.8/PaintedCity-1.8.zip" type="application/octet-stream" sparkle:edSignature="FxFZ5GpHf70dpfdki/UwBmK8yYwOmOdw0quwtEKyPRsZ95en0LPXZSmj1rbBgmqm1REXKxgjaMlvkOcKRnl4BA==" length="4388832" />
+      <description><![CDATA[<p>Christmas has come to the city: Advent candlesticks and paper stars in the windows, a lit Christmas tree in the squares and by the churches, and fairy lights in the trees.</p>
+<p>It's there from the first Sunday of Advent to 13 January. To turn it off, or to keep it all year, use Christmas Decorations in the time and weather menu.</p>]]></description>
+      <enclosure url="https://github.com/iamfedese/painted-city-releases/releases/download/v1.9/PaintedCity-1.9.zip" type="application/octet-stream" sparkle:edSignature="ph7MYdAfkzTadyD0n6eCTJz1jIICJKMfoOlZ1UGurShzNdihzkC/7S5RZKg9yZJAsRpabHf8hA6pmSxpetvmBw==" length="4416970" />
     </item>
   </channel>
 </rss>
