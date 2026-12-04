@@ -40,5 +40,8 @@ $SUDO ditto "$TMP/PaintedCity.app" "$APP"
 $SUDO xattr -dr com.apple.quarantine "$APP" 2>/dev/null || true
 
 VERSION="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$APP/Contents/Info.plist" 2>/dev/null || echo "")"
-echo "Installed Painted City${VERSION:+ $VERSION} in /Applications. It lives in the menu bar (palette icon)."
+echo "Installed Painted City${VERSION:+ $VERSION} in /Applications."
+echo
+echo "Painted City lives in the menu bar, not the Dock: click its framed-picture icon at the top right of the"
+echo "screen to choose the place, painting style, time of day and weather. Opening the app again also shows them."
 open "$APP"
