@@ -3,16 +3,16 @@
   <channel>
     <title>Painted City</title>
     <item>
-      <title>Painted City 1.10</title>
-      <pubDate>Mon, 07 Dec 2026 09:20:36 +0000</pubDate>
-      <sparkle:version>64</sparkle:version>
-      <sparkle:shortVersionString>1.10</sparkle:shortVersionString>
+      <title>Painted City 1.11</title>
+      <pubDate>Tue, 15 Dec 2026 07:50:41 +0000</pubDate>
+      <sparkle:version>99</sparkle:version>
+      <sparkle:shortVersionString>1.11</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Cars, buses, people and headlights have smooth edges instead of pixelated ones.</p>
-<p>People stay clearly visible on grey and overcast days.</p>
-<p>Paper Miniature: fog is a light mist that thickens in the distance, not a wall.</p>
-<p>Paper Miniature: brighter Christmas decorations.</p>]]></description>
-      <enclosure url="https://github.com/iamfedese/painted-city-releases/releases/download/v1.10/PaintedCity-1.10.zip" type="application/octet-stream" sparkle:edSignature="nXdnIH9DDIy+rQu3zT1EJcKh9x9Omdh7VsfKLyKHhB+IBg9tYJc2aglPBgsCY9Hq8MCyob3rqXKwFb4CubvKCQ==" length="4420262" />
+      <description><![CDATA[<p>In Sweden, hills, building heights, trees and roofs now come from Lantmäteriet's survey data.</p>
+<p>Paper Miniature roads are grey tarmac with white lane lines.</p>
+<p>Cliffs and retaining walls look right, and in winter snow slides off steep slopes and roads are ploughed.</p>
+<p>Christmas trees stand where they really are, with rounder lights.</p>]]></description>
+      <enclosure url="https://github.com/iamfedese/painted-city-releases/releases/download/v1.11/PaintedCity-1.11.zip" type="application/octet-stream" sparkle:edSignature="0acCjFJ08QRn0kqjTrsGgnSeBSPo0sALwIbSRxPbgk3a3R3kOmA+HbMmxfC5pn5T/qt8eK5OojgmHy96zqT0Dg==" length="4792223" />
     </item>
   </channel>
 </rss>
