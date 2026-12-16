@@ -3,16 +3,16 @@
   <channel>
     <title>Painted City</title>
     <item>
-      <title>Painted City 1.11</title>
-      <pubDate>Tue, 15 Dec 2026 07:50:41 +0000</pubDate>
-      <sparkle:version>99</sparkle:version>
-      <sparkle:shortVersionString>1.11</sparkle:shortVersionString>
+      <title>Painted City 1.12</title>
+      <pubDate>Wed, 16 Dec 2026 13:36:12 +0000</pubDate>
+      <sparkle:version>126</sparkle:version>
+      <sparkle:shortVersionString>1.12</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>In Sweden, hills, building heights, trees and roofs now come from Lantmäteriet's survey data.</p>
-<p>Paper Miniature roads are grey tarmac with white lane lines.</p>
-<p>Cliffs and retaining walls look right, and in winter snow slides off steep slopes and roads are ploughed.</p>
-<p>Christmas trees stand where they really are, with rounder lights.</p>]]></description>
-      <enclosure url="https://github.com/iamfedese/painted-city-releases/releases/download/v1.11/PaintedCity-1.11.zip" type="application/octet-stream" sparkle:edSignature="0acCjFJ08QRn0kqjTrsGgnSeBSPo0sALwIbSRxPbgk3a3R3kOmA+HbMmxfC5pn5T/qt8eK5OojgmHy96zqT0Dg==" length="4792223" />
+      <description><![CDATA[<p>New settings in the manner of Apple Maps: a search bar, your places, style pictures, and the compass and zoom beside the panel.</p>
+<p>Christmas trees drawn like an illustration, Skeppsbron's 35 m tree, and strings of lights across shopping streets.</p>
+<p>With two or more displays the map runs on across them instead of repeating.</p>
+<p>Boats keep clear of each other, Stockholm's ferries look the part, and the Royal Palace is fixed.</p>]]></description>
+      <enclosure url="https://github.com/iamfedese/painted-city-releases/releases/download/v1.12/PaintedCity-1.12.zip" type="application/octet-stream" sparkle:edSignature="QzYB369Z/0HDi5sz3NwgE7kWka71ovri5ci6IwiFgaZYQLs8ZgPmkvNw/3ehdCX2S2LeEOV2dBo095+UZseKBQ==" length="5544549" />
     </item>
   </channel>
 </rss>
