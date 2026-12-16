@@ -3,16 +3,15 @@
   <channel>
     <title>Painted City</title>
     <item>
-      <title>Painted City 1.12</title>
-      <pubDate>Wed, 16 Dec 2026 13:36:12 +0000</pubDate>
-      <sparkle:version>126</sparkle:version>
-      <sparkle:shortVersionString>1.12</sparkle:shortVersionString>
+      <title>Painted City 1.13</title>
+      <pubDate>Wed, 16 Dec 2026 14:12:08 +0000</pubDate>
+      <sparkle:version>129</sparkle:version>
+      <sparkle:shortVersionString>1.13</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>New settings in the manner of Apple Maps: a search bar, your places, style pictures, and the compass and zoom beside the panel.</p>
-<p>Christmas trees drawn like an illustration, Skeppsbron's 35 m tree, and strings of lights across shopping streets.</p>
-<p>With two or more displays the map runs on across them instead of repeating.</p>
-<p>Boats keep clear of each other, Stockholm's ferries look the part, and the Royal Palace is fixed.</p>]]></description>
-      <enclosure url="https://github.com/iamfedese/painted-city-releases/releases/download/v1.12/PaintedCity-1.12.zip" type="application/octet-stream" sparkle:edSignature="QzYB369Z/0HDi5sz3NwgE7kWka71ovri5ci6IwiFgaZYQLs8ZgPmkvNw/3ehdCX2S2LeEOV2dBo095+UZseKBQ==" length="5544549" />
+      <description><![CDATA[<p>On battery the wallpaper takes it easy, and below 15 % it rests as a still picture until it's charged.</p>
+<p>Feedback reports no longer include the place's name unless you choose to share it exactly.</p>
+<p>Security fixes before sharing more widely.</p>]]></description>
+      <enclosure url="https://github.com/iamfedese/painted-city-releases/releases/download/v1.13/PaintedCity-1.13.zip" type="application/octet-stream" sparkle:edSignature="Ik9YbXmyAZH7QlDAjVKqV3BgZYhzIE5P/h8oniVU05HDuGBkY/3pZa37WKW6rCcyG0hXnV49hF775JGvbTF2Bg==" length="5551687" />
     </item>
   </channel>
 </rss>
