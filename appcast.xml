@@ -3,15 +3,15 @@
   <channel>
     <title>Painted City</title>
     <item>
-      <title>Painted City 1.13</title>
-      <pubDate>Wed, 16 Dec 2026 14:12:08 +0000</pubDate>
-      <sparkle:version>129</sparkle:version>
-      <sparkle:shortVersionString>1.13</sparkle:shortVersionString>
+      <title>Painted City 1.14</title>
+      <pubDate>Wed, 16 Dec 2026 20:25:42 +0000</pubDate>
+      <sparkle:version>134</sparkle:version>
+      <sparkle:shortVersionString>1.14</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>On battery the wallpaper takes it easy, and below 15 % it rests as a still picture until it's charged.</p>
-<p>Feedback reports no longer include the place's name unless you choose to share it exactly.</p>
-<p>Security fixes before sharing more widely.</p>]]></description>
-      <enclosure url="https://github.com/iamfedese/painted-city-releases/releases/download/v1.13/PaintedCity-1.13.zip" type="application/octet-stream" sparkle:edSignature="Ik9YbXmyAZH7QlDAjVKqV3BgZYhzIE5P/h8oniVU05HDuGBkY/3pZa37WKW6rCcyG0hXnV49hF775JGvbTF2Bg==" length="5551687" />
+      <description><![CDATA[<p>The great Christmas tree's lights hang in strings from the star.</p>
+<p>Odd map data can no longer crash the app or keep it loading forever.</p>
+<p>Feedback with the place left out no longer hints at it through the time or weather.</p>]]></description>
+      <enclosure url="https://github.com/iamfedese/painted-city-releases/releases/download/v1.14/PaintedCity-1.14.zip" type="application/octet-stream" sparkle:edSignature="1kPF+MuKS38MtomBjCi58I/J1ah9JIuKF8rSze6DPwyolGk4fIuP8huuvmJ/tk2SWWO2PM3HOZ58+TGtfc9lAA==" length="5574795" />
     </item>
   </channel>
 </rss>
